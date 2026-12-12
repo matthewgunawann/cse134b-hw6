@@ -1,0 +1,84 @@
+---
+layout: base.njk
+title: Project Explorer
+navKey: projects
+description: Search and explore my portfolio projects.
+permalink: project-explorer/index.html
+---
+
+<section>
+    <h2>Project Explorer</h2>
+
+    <p>
+        Search my projects by title, category, or technology.
+    </p>
+
+    <p><a href="/projects/">Back to All Projects</a></p>
+
+    <noscript>
+        <p>
+            JavaScript is required for the project explorer.
+            You can still browse all projects on the Projects page.
+        </p>
+    </noscript>
+</section>
+
+<section id="search-view" hidden>
+    <h2>Search Projects</h2>
+
+    <form id="search-form">
+        <label for="topic">Search term:</label>
+
+        <input
+            type="text"
+            id="topic"
+            name="topic"
+            placeholder="JavaScript, Python, Web Development"
+            required
+        >
+
+        <button type="submit">Search</button>
+    </form>
+
+    <p>
+        Try searching for JavaScript, NBA, Regression,
+        Eleventy, or Web Development.
+    </p>
+</section>
+
+<section id="results-view" hidden>
+    <h2>Search Results</h2>
+
+    <p id="result-summary"></p>
+
+    <p id="no-results" hidden>
+        No projects match your search. Try a different search term.
+    </p>
+
+    <div id="project-results">
+        {% for project in projects %}
+        <article
+            class="search-result"
+            data-search="{{ project.title | escape }} {{ project.category | escape }} {{ project.summary | escape }} {{ project.technologies | join(' ') | escape }}"
+        >
+            <h3>{{ project.title | escape }}</h3>
+
+            <p>{{ project.summary | escape }}</p>
+
+            <p>
+                <a href="/projects/{{ project.slug }}/">
+                    View Project
+                </a>
+            </p>
+        </article>
+        {% endfor %}
+    </div>
+
+    <button id="back-to-search" type="button">
+        Back to Search
+    </button>
+</section>
+
+<p id="search-status" role="status" aria-live="polite"></p>
+
+<script src="/js/project-explorer.js" defer></script>

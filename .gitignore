@@ -1,0 +1,7 @@
+ssg-exercise/node_modules/
+ssg-exercise/_site/
+.DS_Store
+node_modules/
+_site/
+.env
+.env.*

@@ -1,0 +1,15 @@
+<header>
+    <h1>Matthew Gunawan</h1>
+
+    <nav aria-label="Main navigation">
+        <a href="/"{% if navKey == "home" %} aria-current="page"{% endif %}>Home</a>
+        <a href="/about/"{% if navKey == "about" %} aria-current="page"{% endif %}>About</a>
+        <a href="/projects/"{% if navKey == "projects" %} aria-current="page"{% endif %}>Projects</a>
+        <a href="/experience/"{% if navKey == "experience" %} aria-current="page"{% endif %}>Experience</a>
+        <a href="/contact/"{% if navKey == "contact" %} aria-current="page"{% endif %}>Contact</a>
+    </nav>
+
+    <button id="theme-toggle" type="button" hidden>
+        Switch to Dark
+    </button>
+</header>

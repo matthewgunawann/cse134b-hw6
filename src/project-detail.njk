@@ -1,0 +1,92 @@
+---
+layout: base.njk
+navKey: projects
+pagination:
+    data: projects
+    size: 1
+    alias: project
+permalink: "projects/{{ project.slug }}/index.html"
+eleventyComputed:
+    title: "{{ project.title }}"
+    description: "{{ project.summary }}"
+---
+
+<section>
+    <p><a href="/projects/">&larr; Back to Projects</a></p>
+
+    <h2>{{ project.title | escape }}</h2>
+
+    <p>
+        <strong>Category:</strong>
+        {{ project.category | escape }}
+    </p>
+
+    <p>{{ project.description | escape }}</p>
+</section>
+
+<section>
+    <h2>Technologies and Methods</h2>
+
+    <ul>
+        {% for technology in project.technologies %}
+        <li>{{ technology | escape }}</li>
+        {% endfor %}
+    </ul>
+</section>
+
+<section>
+    <h2>Key Contributions</h2>
+
+    <ul>
+        {% for contribution in project.contributions %}
+        <li>{{ contribution | escape }}</li>
+        {% endfor %}
+    </ul>
+</section>
+
+<section>
+    <h2>Explore More</h2>
+
+    <p><a href="/projects/">View All Projects</a></p>
+    <p><a href="/contact/">Contact Me</a></p>
+</section>
+
+{% if project.slug == "personal-portfolio" %}
+<section>
+    <h2>GitHub Repository</h2>
+
+    <p>
+        View live repository information to learn more about
+        the source code and development activity of this portfolio.
+    </p>
+
+    <div id="repo-controls" hidden>
+        <label for="repo-view">Display:</label>
+
+        <select id="repo-view">
+            <option value="overview">Overview</option>
+            <option value="activity">Repository Activity</option>
+        </select>
+    </div>
+
+    <github-repo
+        repository="matthewgunawann/cse134b-hw6"
+        view="overview">
+    </github-repo>
+
+    <noscript>
+        <p>
+            JavaScript is disabled. Live repository information
+            is unavailable, but you can view the source code on GitHub.
+        </p>
+    </noscript>
+
+    <p>
+        <a href="https://github.com/matthewgunawann/cse134b-hw6">
+            View Source Code on GitHub
+        </a>
+    </p>
+
+    <script src="/js/github-repo.js" defer></script>
+</section>
+{% endif %}

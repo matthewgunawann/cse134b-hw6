@@ -1,0 +1,69 @@
+---
+layout: base.njk
+title: Projects
+navKey: projects
+description: My software engineering, web development, and data science projects.
+permalink: projects/index.html
+---
+
+<section>
+    <h2>My Projects</h2>
+
+    <p>
+        Here are some of my software engineering,
+        web development, and data science projects.
+    </p>
+
+    <p>
+        <a href="/project-explorer/">Search My Projects</a>
+    </p>
+</section>
+
+<section>
+    <h2>Featured Projects</h2>
+
+    {% for project in projects %}
+    <project-card>
+        <article>
+            <h3>{{ project.title | escape }}</h3>
+
+            <p>
+                <strong>Category:</strong>
+                {{ project.category | escape }}
+            </p>
+
+            <p>{{ project.summary | escape }}</p>
+
+            <p>
+                <a href="/projects/{{ project.slug }}/">
+                    View Project
+                </a>
+            </p>
+        </article>
+    </project-card>
+    {% endfor %}
+</section>
+
+<section>
+    <h2>Technical Interests</h2>
+
+    <ul>
+        <li>Software Engineering</li>
+        <li>Web Development</li>
+        <li>Data Science</li>
+        <li>Statistical Analysis</li>
+        <li>Artificial Intelligence</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Explore More</h2>
+
+    <p>
+        <a href="/experience/">View My Professional Experience</a>
+    </p>
+
+    <p>
+        <a href="/contact/">Contact Me</a>
+    </p>
+</section>

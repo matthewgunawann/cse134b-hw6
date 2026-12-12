@@ -1,0 +1,44 @@
+[
+    {
+        "slug": "astrotype",
+        "title": "AstroType",
+        "category": "Web Development and Game Development",
+        "technologies": ["JavaScript", "HTML", "CSS"],
+        "summary": "An interactive typing game that helps beginners practice programming syntax.",
+        "description": "AstroType is an interactive typing game designed to help beginners practice JavaScript, HTML, and CSS syntax through falling code-snippet asteroids.",
+        "contributions": [
+            "Implemented gameplay logic and user input handling.",
+            "Developed scoring mechanisms and interactive visual elements.",
+            "Collaborated using Git branching, pull requests, and code reviews."
+        ]
+    },
+    {
+        "slug": "nba-workload-analysis",
+        "title": "NBA Workload & Performance Analysis",
+        "category": "Data Science and Statistical Analysis",
+        "technologies": ["Exploratory Data Analysis", "Statistical Testing", "Regression"],
+        "summary": "An analysis of NBA player workload, shooting efficiency, and player availability.",
+        "description": "This project analyzed 26,651 NBA player-game logs to investigate how heavy playing minutes and short rest periods relate to shooting efficiency and player availability.",
+        "contributions": [
+            "Analyzed 26,651 NBA player-game records.",
+            "Applied statistical testing and regression analysis.",
+            "Investigated relationships between workload and performance.",
+            "Found that heavy-workload players did not show lower availability, suggesting possible selection bias."
+        ]
+    },
+    {
+        "slug": "personal-portfolio",
+        "title": "Personal Portfolio Website",
+        "category": "Web Development",
+        "technologies": ["HTML", "CSS", "JavaScript", "Eleventy", "Nunjucks"],
+        "summary": "A personal portfolio showcasing my projects, experience, and technical skills.",
+        "description": "I developed this portfolio for CSE 134B at UC San Diego. The website uses Eleventy to generate pages from shared layouts and structured content.",
+        "contributions": [
+            "Built a responsive website using semantic HTML and CSS.",
+            "Implemented dark and light themes using localStorage.",
+            "Developed forms with HTML and JavaScript validation.",
+            "Migrated the website to Eleventy using shared layouts.",
+            "Generated project pages from structured JSON data."
+        ]
+    }
+]

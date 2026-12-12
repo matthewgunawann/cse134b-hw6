@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ description | escape }}">
+    <title>Matthew Gunawan | {{ title | escape }}</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="/js/theme.js" defer></script>
+    {% if formScript %}
+    <script src="/js/form.js" defer></script>
+    {% endif %}
+</head>
+<body>
+    {% include "header.njk" %}
+
+    <main id="main-content">
+        {{ content | safe }}
+    </main>
+
+    {% include "footer.njk" %}
+</body>
+</html>
